@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+models/*.pth
+outputs/*
+!outputs/.gitkeep
+data/raw/LivDet2017/*
+!data/raw/LivDet2017/PUT_DATASET_HERE.txt
+data/metadata/*.csv
+.DS_Store
